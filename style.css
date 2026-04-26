@@ -1,0 +1,242 @@
+*,
+*::before,
+*::after {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+ margin: 0;
+ padding: 0;
+ border: 0;
+ font: inherit;
+ font-size: 100%;
+ vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section {
+ display: block;
+}
+
+ol,
+ul {
+ list-style: none;
+}
+
+blockquote,
+q {
+ quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+ content: '';
+}
+
+table {
+ border-collapse: collapse;
+ border-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+ font: inherit;
+ border: none;
+ outline: none;
+ cursor: pointer;
+}
+
+a {
+ text-decoration: none;
+ color: inherit;
+ cursor: pointer;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+ display: block;
+ max-width: 100%;
+}
+
+body {
+ line-height: 1.5;
+ -webkit-font-smoothing: antialiased;
+ font-family: sans-serif;
+}
+
+.container {
+ width: 100%;
+ max-width: 1280px;
+ margin: 0 auto;
+ padding: 0 20px;
+ container-type: inline-size;
+}
+
+#todo {
+ padding: 50px 0;
+ .todo {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  .todo-form {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   input {
+    border: 2px solid lightseagreen;
+    padding: 15px;
+    width: 400px;
+    font-size: 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    color: #000;
+   }
+   ::placeholder {
+    color: #000;
+   }
+   button {
+    padding: 12px 30px;
+    border: 2px solid lightseagreen;
+    background: transparent;
+    font-size: 20px;
+    border-radius: 20px;
+    color: lightsalmon;
+    font-weight: 600;
+    transition: 0.5s ease-in-out;
+    &:hover {
+     transform: translateY(-2px) scale(1.02);
+    }
+   }
+  }
+ }
+ .todo-lists {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  .todo-item {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   cursor: pointer;
+   width: 600px;
+   border-radius: 20px;
+   padding: 20px;
+   border: 2px solid #000;
+   color: lightcoral;
+  }
+ }
+ .error {
+  text-align: center;
+  font-size: 2rem;
+  color: red;
+  text-transform: uppercase;
+ }
+}
+
+.empty {
+ color: green;
+ font-size: 2rem;
+ text-transform: uppercase;
+ text-align: center;
+}
